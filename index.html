@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Bem-vindo</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon"> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">GameHub</a>
+        <nav>
+            <a href="index.html" class="nav-item active">Início</a>
+            <a href="catalogo.html" class="nav-item">Catálogo</a>
+            <button id="btnNovoJogo" class="nav-item btn-primary">+ Novo Jogo</button>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="bem-vindo">
+            <h2>Bem-vindo ao GameHub!</h2>
+            <p>Sua biblioteca virtual e catálogo de jogos favoritos. Utilize o menu acima para explorar, adicionar ou editar seus títulos.</p>
+            <div class="opcoes">
+                <a href="catalogo.html" class="btn btn-explorar">Explorar o Catálogo</a>
+                <button id="btnNovoJogoHome" class="btn btn-secondary-home">+ Novo Jogo</button>
+            </div>
+        </section>
+    </main>
+    <div id="modalCadastro" class="modal"></div>
+    <script src="script.js"></script>
+</body>
+</html>

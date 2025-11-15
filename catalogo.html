@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Catálogo de Jogos</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">GameHub</a>
+        <nav>
+            <a href="index.html" class="nav-item">Início</a>
+            <a href="catalogo.html" class="nav-item active">Catálogo</a>
+            <button id="btnNovoJogo" class="nav-item btn-primary">+ Novo Jogo</button>
+        </nav>
+    </header>
+    <main class="container">
+        <section id="listaCatalogo">
+            <h2>Catálogo de Jogos (<span id="contadorJogos">0</span> Títulos)</h2>
+            <div class="tabela-jogos"></div>
+        </section>
+        <section id="detalhesJogo" class="detalhes-jogo" style="display:none;"></section>
+    </main>
+    <div id="modalCadastro" class="modal"></div>
+    <script src="script.js"></script>
+</body>
+</html>

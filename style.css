@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif;
+    background-color: #0a0a0a;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+.navbar {
+    background-color: #1c1c1c;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+.logo {
+    color: #007bff;
+    font-size: 1.8em;
+    text-decoration: none;
+}
+nav a, .btn-primary {
+    color: #f0f0f0;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-left: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    border: none;
+    font-size: 1em;
+}
+nav a:hover, .btn-primary:hover {
+    background-color: #2a2a2a;
+}
+.nav-item.active {
+    border-bottom: 2px solid #007bff;
+}
+.btn-primary {
+    background-color: #007bff;
+    font-weight: bold;
+    color: #ffffff;
+}
+.bem-vindo {
+    background-color: #1c1c1c;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.bem-vindo h2 {
+    color: #007bff;
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+.bem-vindo p {
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+.opcoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s;
+    min-width: 250px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+.btn-explorar {
+    background-color: #007bff;
+    color: #0a0a0a;
+}
+.btn-explorar:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+.btn-secondary-home {
+    background-color: #555;
+    color: #ffffff;
+}
+.btn-secondary-home:hover {
+    background-color: #777;
+    transform: translateY(-2px);
+}
+.tabela-jogos {
+    display: flex;
+    flex-direction: column;
+}
+.jogo-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #333;
+    transition: background-color 0.2s;
+}
+.jogo-row:hover {
+    background-color: #1c1c1c;
+}
+.jogo-info {
+    flex-grow: 1;
+}
+.jogo-info h4 {
+    margin-bottom: 5px;
+    font-size: 1.2em;
+}
+.jogo-info span {
+    color: #aaa;
+    font-size: 0.9em;
+}
+.jogo-acoes button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    background-color: transparent;
+    color: #007bff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.jogo-acoes button:hover {
+    background-color: #007bff;
+    color: #0a0a0a;
+}
+.jogo-acoes .btn-editar {
+    border-color: #ffc107;
+    color: #ffc107;
+}
+.jogo-acoes .btn-editar:hover {
+    background-color: #ffc107;
+    color: #0a0a0a;
+}
+.detalhes-jogo {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.detalhes-jogo h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+.detalhes-jogo p {
+    margin-bottom: 10px;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.85);
+}
+.modal-content {
+    background-color: #001f3f;
+    margin: 10% auto;
+    padding: 30px;
+    border: 1px solid #003366;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+.modal-content h3 {
+    color: #007bff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.campo {
+    margin-bottom: 15px;
+}
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+.campo input[type="text"], .campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #003366;
+    background-color: #0a0a0a;
+    color: #f0f0f0;
+    border-radius: 4px;
+    font-size: 1em;
+}
+.campo textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+.botoes-modal {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+.btn-modal {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-cancelar {
+    background-color: #555;
+    color: white;
+}
+.btn-cadastrar {
+    background-color: #007bff;
+    color: #0a0a0a;
+}
+.btn-cancelar:hover { background-color: #777; }
+.btn-cadastrar:hover { background-color: #0056b3; }
